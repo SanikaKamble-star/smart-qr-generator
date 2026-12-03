@@ -1,8 +1,8 @@
 # Smart QR Code Generator V1.1
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20QR%20Generator-blue?style=for-the-badge)](https://sanikakamble-star.github.io/smart-qr-generator/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20QR%20Generator-blue?style=for-the-badge)](https://sanikakamble-star.github.io/smart-qr-generator/smart-qr-generator/)
 
-**🌐 Live Website:** [Launch Smart QR Generator](https://sanikakamble-star.github.io/smart-qr-generator/)
+**🌐 Live Website:** [Launch Smart QR Generator](https://sanikakamble-star.github.io/smart-qr-generator/smart-qr-generator/)
 
 ![Version](https://img.shields.io/badge/Version-1.1-blue)
 ![Platform](https://img.shields.io/badge/Platform-Web%20%7C%20PWA-green)
